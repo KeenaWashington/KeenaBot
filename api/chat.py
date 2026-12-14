@@ -104,7 +104,7 @@ def chat():
 
     try:
         r = client.chat.completions.create(
-            model="gpt-5-nano",
+            model="gpt-6-luna",
             reasoning_effort="low",
             messages=messages,
         )

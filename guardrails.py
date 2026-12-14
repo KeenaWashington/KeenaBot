@@ -98,7 +98,7 @@ def judge_response(
     policy: Dict,
     capabilities: Set[str],
     profile_terms: Dict[str, Set[str]] | None,
-    model: str = "gpt-5-nano",
+    model: str = "gpt-6-luna",
 ) -> Tuple[str, str, str]:
     """Use a small model to judge if the draft should be sent as-is.
 
